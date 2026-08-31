@@ -22,3 +22,11 @@
                        ▼
                     website
               /var/www/website-folder
+
+### Other details
+For the domain I used the domain.digiplat.org service that provides free subdomains. And as of the time Im writing this the web app Im running on the site is my [Vinyl Project]([https://google.com](https://github.com/FLCL84L/vinyl)) but Im working on a new one and the site is not online 24/7, I turn it on sporadically when Im testing something.
+
+### Video of the website running
+This is a video demonstration of the current state of the online site as the time Im writing this:
+
+<video src="https://github.com/user-attachments/assets/9204d6b0-d6e9-4a25-b72c-ade21a2a6a8e" controls></video>
