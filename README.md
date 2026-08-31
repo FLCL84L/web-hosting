@@ -17,8 +17,8 @@
                        ▼
                   Ubuntu laptop
                        │
-                    nginx
+                     nginx
                        │
                        ▼
-                   website
+                    website
               /var/www/website-folder
