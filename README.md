@@ -30,3 +30,5 @@ For the domain I used the domain.digiplat.org service that provides free subdoma
 This is a video demonstration of the current state of the online site as the time Im writing this:
 
 <video src="https://github.com/user-attachments/assets/9204d6b0-d6e9-4a25-b72c-ade21a2a6a8e" controls></video>
+
+Note: after the recording I realised there is no audio capture on the method I used but there is music playing on the web app.
